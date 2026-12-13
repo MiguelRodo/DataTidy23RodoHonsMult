@@ -6,3 +6,5 @@
 ^_projr-local\.yml$
 
 ^CITATION\.cff$
+^AGENTS\.md$
+^\.agents$
