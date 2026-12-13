@@ -14,7 +14,7 @@ abstract: Tidy data for demonstration and assessment for UCT statistics honours 
 authors:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 preferred-citation:
   type: generic
   title: 'DataTidy23RodoHonsMult: Tidy data for demonstration and assessment for UCT
@@ -22,7 +22,7 @@ preferred-citation:
   authors:
   - family-names: Rodo
     given-names: Miguel
-    email: miguel.rodo@uct.ac.za
+    email: miguel.rodo@outlook.com
   url: https://github.com/MiguelRodo/DataTidy23RodoHonsMult/#readme
   abstract: Tidy data for demonstration and assessment for UCT statistics honours
     multivariate course
@@ -32,4 +32,4 @@ url: https://github.com/MiguelRodo/DataTidy23RodoHonsMult/#readme
 contact:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
